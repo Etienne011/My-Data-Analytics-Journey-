@@ -21,6 +21,7 @@ Platform: Cisco Networking Academy
 STATUS: Current Learning 
 
 MY FUTURE GOALS
+
 Develop practical data analysis skills.
 Work with real-world datasets.
 Create meaningful data visualizations.
